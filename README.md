@@ -157,6 +157,11 @@ You can easily extend the platform by:
 - numpy >= 1.24.0
 - pandas >= 2.0.0
 
+## Diagram
+
+<img width="3952" height="3226" alt="image" src="https://github.com/user-attachments/assets/ec8bfa85-212e-4d60-92b6-6179261e8e91" />
+
+
 ## License
 
 This project is provided as-is for educational and demonstration purposes.
